@@ -11,6 +11,7 @@ else:
 
 
 
+
 # amount = float(input("Enter purchase amount: "))
 # if amount >= 1000:
 #     print("You get a 10% discount")
